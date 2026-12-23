@@ -1,0 +1,4 @@
+root: ./
+
+redirects:
+  multiple-staking/jupiter-native-stake-multiple: about-dawn-labs/services.md

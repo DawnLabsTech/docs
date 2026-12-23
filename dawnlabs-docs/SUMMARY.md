@@ -6,11 +6,8 @@
 
 * [Services](about-dawn-labs/services.md)
 * [Validator](about-dawn-labs/validator.md)
+* [APY Methodology](about-dawn-labs/apy-methodology.md)
 * [Links & Contacts](about-dawn-labs/contact.md)
-
-## Multiple Staking
-
-* [Jupiter Native Stake Multiple](multiple-staking/jupiter-native-stake-multiple.md)
 
 ## Partner Protocols
 
