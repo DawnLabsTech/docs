@@ -1,1 +1,4 @@
 root: ./
+
+redirects:
+  multiple-staking/jupiter-native-stake-multiple: about/services.md

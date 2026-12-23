@@ -9,10 +9,6 @@
 * [APY Methodology](about/apy-methodology.md)
 * [Links & Contacts](about/contact.md)
 
-## Multiple Staking
-
-* [Jupiter Native Stake Multiple](multiple-staking/jupiter-native-stake-multiple.md)
-
 ## Partner Protocols
 
 * [Raiku](protocol/raiku.md)

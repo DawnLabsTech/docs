@@ -3,7 +3,7 @@
 A reference guide for enterprises evaluating **DoubleZero Edge** — a dedicated high-performance network that delivers Solana raw market data to latency-sensitive trading operations.
 
 {% hint style="info" %}
-**Status (April 2026)**: DoubleZero Edge is **live and generally available** with permissionless onboarding. Performance figures below reflect DoubleZero's published claims; no third-party audited SLA is currently published.
+**Status (December 2026)**: DoubleZero Edge is **live**, with subscription through a CLI and prepaid onchain payment. Performance figures below are DoubleZero's own published claims, and its product page does not state an SLA.
 {% endhint %}
 
 ---
@@ -23,7 +23,7 @@ The mental model is **traditional finance market data distribution**, applied to
 | **Delivery network** | Public internet, gossip propagation | Dedicated fiber, multicast |
 | **Data type** | Structured RPC / streaming responses | Raw shreds (pre-parse) |
 | **Fanout model** | Peer-to-peer relay | Publisher → network → subscribers |
-| **Pricing** | Subscription to managed API | Per-epoch USDC seat, regional |
+| **Pricing** | Subscription to managed API | Per-device monthly seat, tiered by metro |
 | **Target user** | Broad developer base | Latency-sensitive trading |
 
 ---
@@ -80,17 +80,18 @@ Ask: **"Would 10–30 milliseconds of earlier market data change a trade decisio
 
 ### Published performance claims
 
-* **~28 ms faster shred delivery at p95**, measured across 50,000 slots against a public-internet baseline
-* **~90 % win rate** in slots where a DoubleZero-connected validator is the leader (official figure)
-* **30+ metros globally**, regionally priced
-* **~45 % of Solana stake** publishing to Edge; **~52 %** connected to DoubleZero network overall
+As published on DoubleZero's [product page](https://doublezero.xyz/dz-edge). Scoreboard figures are as of June 15, 2026.
+
+* **28 ms p95 improvement** over Jito ShredStream, measured across 50,000 slots
+* **99.0% win rate** on DoubleZero's scoreboard
+* **30 metros**
+* **412 validators publishing**, representing **47.3 %** of stake
 
 ### Economic model
 
-* **Per-seat, per-epoch, per-device** pricing in USDC
-* **Dynamic and regional** — prices vary by metro and device, recalculated each epoch
-* **Permissionless onboarding, no minimum commitment**
-* **Seat tenure depends on escrow** — funding monitoring is an operational requirement
+* **Per device, per month**, payable by card or USDC
+* **Tiered by metro** — $1,500 (Frankfurt, Amsterdam), $900 (London, New York, Singapore, Tokyo), $450 (all other metros). Check DoubleZero's subscribe page for current rates
+* **Prepaid onchain** — funding monitoring is an operational requirement
 
 ### What's in the feed
 
@@ -119,8 +120,8 @@ Organizations with existing low-latency trading infrastructure (co-located serve
 
 Decision-makers should weigh the following before committing:
 
-* **No published SLA** — operational dashboards exist, but no formal uptime guarantee, service credits, or remediation terms
-* **Limited public audit trail** — no formal third-party security audit of Edge-specific components currently published
+* **No SLA stated** — a public scoreboard exists, but the product page gives no uptime guarantee, service credits, or remediation terms
+* **Limited public audit trail** — the product page does not mention a third-party security audit of Edge
 * **Roadmap vs. shipping features** — the DoubleZero whitepaper describes programmable edge filtration, DDoS mitigation, state sync, and MEV support; Edge today ships the raw Solana shred market data feed. Evaluate against what is live, not what is planned
 * **New vendor dependency** — a dedicated network provider on a critical data path should be reflected in business continuity planning
 
@@ -143,7 +144,7 @@ If realized, Edge repositions itself as a **cross-market data distribution platf
 2. **Do we have in-house network engineering?** If no, integration cost likely exceeds benefit
 3. **Can we absorb a read-path-only product?** Edge solves one layer — RPC procurement and transaction submission infrastructure are still required
 4. **What is our Solana leader / stake exposure?** Higher exposure amplifies Edge's value on the publisher side
-5. **Are we comfortable without a formal SLA today?** Mission-critical use typically wants contractual uptime guarantees; Edge does not yet publish them
+5. **Are we comfortable without a formal SLA today?** Mission-critical use typically wants contractual uptime guarantees; the product page does not state them
 
 ---
 
@@ -167,5 +168,5 @@ For enterprises evaluating DoubleZero Edge, Dawn Labs can:
 ---
 
 {% hint style="info" %}
-**Last reviewed**: April 2026. Figures and roadmap items may change; re-verify with DoubleZero's official channels before making commitments.
+**Last reviewed**: December 2026. Figures and roadmap items may change; re-verify with DoubleZero's official channels before making commitments.
 {% endhint %}

@@ -10,18 +10,20 @@ Dawn Labs is a **Solana operations partner** for exchanges, DATs (Digital Asset 
 
 | Service | Description | Status |
 |---------|-------------|--------|
-| **[SOL Staking](about/services.md#sol-staking)** | Native Staking, LST Staking, Multiple Staking (0% commission + kickback for VIPs) | Live |
+| **[SOL Staking](about/services.md#sol-staking)** | Native Staking (0% commission + kickback for VIPs), LST Staking | Live |
 
 ### Consulting
 
 | Service | Description | Status |
 |---------|-------------|--------|
 | **[Validator Growth](about/services.md#validator-growth)** | Onboarding, training, and growth strategy for enterprise validators | Available |
+| **[Japan GTM](about/services.md#japan-gtm)** | Japan market entry support for Solana protocols, project by project | Available |
 
 ## Why Dawn Labs?
 
 - **Validator-Native** — Our yield strategies start at the infrastructure layer, giving us structural alpha unavailable to pure DeFi aggregators
-- **$150M+ Assets Managed** — Proven track record with institutional-scale operations
+- **SOC 2 Type II Attested** — Independent service auditor's examination of Security controls, July 1 – October 1, 2026 ([Trust Center](https://trust.dawnlabs.tech/))
+- **Non-Custodial** — Stake and withdraw authorities stay with you
 - **APAC-Based** — Bridging the Japanese market to the Solana ecosystem
 - **Compliance-Ready** — Navigate regulation and audit requirements together
 
@@ -31,7 +33,7 @@ Dawn Labs is a **Solana operations partner** for exchanges, DATs (Digital Asset 
 |---|---|
 | **Legal Entity** | CHAIN TEC LAB - FZCO |
 | **Location** | IFZA Business Park, DDP, Dubai Silicon Oasis, UAE |
-| **Website** | [dawnlabs.tech](https://dawnlabs.tech) |
+| **Website** | [dawnlabs.tech](https://www.dawnlabs.tech/) |
 | **X (Twitter)** | [@dawnlabs00](https://x.com/dawnlabs00) |
 
 ## Team
@@ -43,4 +45,4 @@ Dawn Labs is a **Solana operations partner** for exchanges, DATs (Digital Asset 
 
 ---
 
-> **Disclaimer**: Staking and leveraged staking strategies involve risk. Past performance does not guarantee future results. Please review our [Disclaimer](legal/disclaimer.md) before using our services.
+> **Disclaimer**: Staking involves risk. Past performance does not guarantee future results. Please review our [Disclaimer](legal/disclaimer.md) before using our services.
